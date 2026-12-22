@@ -16,3 +16,5 @@ __pycache__/
 *.mp3
 .DS_Store
 Thumbs.db
+Test/
+desktop.ini
