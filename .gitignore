@@ -1,0 +1,18 @@
+# API keys आणि सिक्रेट्स कधीही अपलोड करू नका
+.streamlit/secrets.toml
+.env
+*.env
+
+# Python virtual environments आणि cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.py[cod]
+*.egg-info/
+
+# तात्पुरत्या मीडिया आणि OS फाइल्स
+*.mp4
+*.mp3
+.DS_Store
+Thumbs.db
